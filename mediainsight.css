@@ -30,3 +30,11 @@
 }
 .t-mediainsight .btn--primary{background:var(--mediainsight);color:var(--on-accent)}
 .t-mediainsight .btn--primary:hover{background:#FF9BCB}
+
+/* Marque MediaInsight : picto plein, nom en Space Grotesk, point rose, « by Kovo » discret */
+.mi-marque{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);margin:0}
+.mi-nom{font:600 22px/1 var(--f-head);letter-spacing:-.02em;color:var(--text)}
+.mi-point{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--mediainsight);margin-left:2px}
+.mi-by{font-size:11px;letter-spacing:.06em;color:var(--muted);align-self:flex-end;padding-bottom:3px}
+@media (max-width:640px){.topbar .mi-by{display:none}.mi-nom{font-size:19px}}
+.mi-marque img{height:32px;width:32px}
